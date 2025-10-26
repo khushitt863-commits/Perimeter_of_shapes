@@ -1,0 +1,49 @@
+#include <iostream>
+#include <cmath>   // for M_PI
+using namespace std;
+
+int main() {
+    int choice;
+    cout << "Choose a shape to find perimeter:" << endl;
+    cout << "1. Circle" << endl;
+    cout << "2. Square" << endl;
+    cout << "3. Rectangle" << endl;
+    cout << "4. Triangle" << endl;
+    cout << "Enter your choice (1-4): ";
+    cin >> choice;
+
+    switch (choice) {
+        case 1: {
+            float radius;
+            cout << "Enter radius: ";
+            cin >> radius;
+            cout << "Perimeter of Circle = " << 2 * M_PI * radius << endl;
+            break;
+        }
+        case 2: {
+            float side;
+            cout << "Enter side: ";
+            cin >> side;
+            cout << "Perimeter of Square = " << 4 * side << endl;
+            break;
+        }
+        case 3: {
+            float length, breadth;
+            cout << "Enter length and breadth: ";
+            cin >> length >> breadth;
+            cout << "Perimeter of Rectangle = " << 2 * (length + breadth) << endl;
+            break;
+        }
+        case 4: {
+            float a, b, c;
+            cout << "Enter three sides: ";
+            cin >> a >> b >> c;
+            cout << "Perimeter of Triangle = " << (a + b + c) << endl;
+            break;
+        }
+        default:
+            cout << "Invalid choice!" << endl;
+    }
+
+    return 0;
+}
